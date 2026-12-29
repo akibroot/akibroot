@@ -1,10 +1,8 @@
 # Hi, I'm Istiauque Hossain Akib
 
 **BSc CSE Student at AIUB** · Focused on **Cloud Engineering, DevOps & Linux**  
-📍 Dhaka, Bangladesh · Open to Internships & Remote Opportunities
-
-[[https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white]](https://linkedin.com/in/istiauque-akib)
-[[https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white]](mailto:istiauque.akib@gmail.com)
+📍 Dhaka, Bangladesh · Open to Internships & Remote Opportunities  
+[LinkedIn](https://linkedin.com/in/istiauque-akib) · [Email](mailto:istiauque.akib@gmail.com)
 
 ### What I'm Focused On
 - Building hands-on Cloud & DevOps labs in [`cloud-devops-journey`](https://github.com/akibroot/cloud-devops-journey)
